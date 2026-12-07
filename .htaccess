@@ -1,0 +1,18 @@
+# Hisaab.pk — Apache settings (works on XAMPP and on live Apache hosting)
+# 1) Open index.html automatically when a folder URL is visited
+#    (fixes Apache showing "Index of ..." file listings)
+DirectoryIndex index.html
+
+# 2) Never show a file listing for any folder
+Options -Indexes
+
+# 3) Serve .webp images with the correct type
+AddType image/webp .webp
+
+# 4) Cache static files for 1 month (speed)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+</IfModule>

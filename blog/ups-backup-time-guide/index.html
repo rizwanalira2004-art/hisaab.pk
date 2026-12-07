@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPS Backup Time: How Long Will Your UPS Last? (Pakistan Guide 2026)</title>
+<meta name="description" content="How long will your UPS last? Backup time = battery volts × Ah × usable share × efficiency ÷ load. Worked examples for 100Ah, 150Ah and 200Ah batteries, typical loads, inverter vs UPS, and why real backup is shorter.">
+<link rel="canonical" href="https://hisaab.pk/blog/ups-backup-time-guide/">
+<meta property="og:title" content="UPS Backup Time: How Long Will Your UPS Last? (Pakistan Guide 2026)">
+<meta property="og:description" content="Battery Ah × voltage ÷ load — a simple formula for UPS backup time, with worked examples and a battery size guide. How many hours will it last during load shedding?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://hisaab.pk/blog/ups-backup-time-guide/">
+<meta property="og:image" content="https://hisaab.pk/assets/images/blog-ups-backup.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "UPS Backup Time: How Long Will Your UPS Last? (Pakistan Guide 2026)",
+  "description": "How long will your UPS last? Backup time = battery volts × Ah × usable share × efficiency ÷ load. Worked examples for 100Ah, 150Ah and 200Ah batteries, typical loads, inverter vs UPS, and why real backup is shorter.",
+  "author": { "@type": "Organization", "name": "Hisaab.pk", "url": "https://hisaab.pk/" },
+  "publisher": { "@type": "Organization", "name": "Hisaab.pk", "url": "https://hisaab.pk/" },
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "mainEntityOfPage": "https://hisaab.pk/blog/ups-backup-time-guide/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hisaab.pk/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hisaab.pk/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "UPS Backup Time Guide", "item": "https://hisaab.pk/blog/ups-backup-time-guide/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How is UPS backup time calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Backup hours = (battery volts × amp-hours × depth of discharge × inverter efficiency) ÷ load in watts. A lead-acid battery can safely use only 50% of its capacity; a lithium battery about 90%. Inverter efficiency is typically around 85%." } },
+    { "@type": "Question", "name": "How long will a 12V 200Ah battery last on a 300W load?", "acceptedAnswer": { "@type": "Answer", "text": "A 12V 200Ah lead-acid battery stores 2,400 Wh, but only 50% is usable, and the inverter loses about 15% — leaving 1,020 usable Wh. At a 300 W load that gives 3.4 hours, or 3 hours 24 minutes. The same size lithium battery would last about 6 hours 7 minutes." } },
+    { "@type": "Question", "name": "How long will a 150Ah battery run a fan?", "acceptedAnswer": { "@type": "Answer", "text": "A 12V 150Ah lead-acid battery gives about 765 usable Wh (12 × 150 × 50% × 85%). One 80 W ceiling fan runs for about 9 hours 34 minutes on it; two fans (160 W) for about 4 hours 47 minutes. A 35 W BLDC fan alone would run for over 21 hours." } },
+    { "@type": "Question", "name": "What is the difference between a UPS and an inverter?", "acceptedAnswer": { "@type": "Answer", "text": "A UPS is an inverter, a battery and a charger in one box, with automatic switchover in milliseconds — made for computers and small loads. A standalone inverter needs a separate battery and charger, switches over more slowly, and is the usual choice for running a whole home's fans and lights. A hybrid solar inverter adds solar panels to the same box." } },
+    { "@type": "Question", "name": "What size battery do I need for 4 hours backup?", "acceptedAnswer": { "@type": "Answer", "text": "Ah needed = (load in watts × hours) ÷ (battery volts × usable share × efficiency). For a 12 V lead-acid battery that is watts × hours ÷ 5.1. A 300 W load for 4 hours needs about 235 Ah — two 150 Ah batteries in parallel. A 500 W load for 4 hours needs about 392 Ah — two 200 Ah batteries in parallel." } },
+    { "@type": "Question", "name": "Why is my real UPS backup shorter than the calculator says?", "acceptedAnswer": { "@type": "Answer", "text": "The simple formula assumes a healthy, new battery at room temperature. In practice, lead-acid batteries give less capacity at heavy loads (Peukert's law) — a 185 Ah tubular battery at 300 W gives about 2 hours 20 minutes, not 3 hours. Age, summer heat and incomplete recharging between outages all shorten backup further." } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="../../">Hisaab<span>.pk</span></a>
+    <nav>
+      <a href="../../">Home</a>
+      <a href="../../all-tools/">All Tools</a>
+      <a href="../../blog/">Blog</a>
+      <a href="../../about/">About Us</a>
+      <a href="../../contact/">Contact Us</a>
+    </nav>
+<div class="lang-switch" role="navigation" aria-label="Language">
+  <a href="./" class="active" lang="en">English</a>
+  <a href="../../ur/" lang="ur">اردو</a>
+  <a href="../../ar/" lang="ar">العربية</a>
+</div>
+  </div>
+</header>
+
+<div class="wrap wrap-narrow">
+  <p class="breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../">Blog</a> &rsaquo; UPS Backup Time Guide</p>
+  <h1>UPS Backup Time: How Long Will Your UPS Last? (Pakistan Guide)</h1>
+  <p class="updated">Published: 7 December 2026 &middot; Last updated: 7 December 2026 &middot; Electricity, Solar &amp; UPS</p>
+
+  <img class="blog-featured-img" src="../../assets/images/blog-ups-backup.webp" alt="UPS Backup Time: How Long Will Your UPS Last? (Pakistan Guide)" width="1200" height="800">
+
+  <p>Load shedding starts, the lights go out, and the first question is always the same: <em>How many hours will the UPS last?</em> The shopkeeper probably told you "3–4 hours", but that number depends entirely on two things — how big your battery is, and how much load you put on it. A 200 Ah battery running one fan lasts all night; the same battery running fans, a TV and a fridge dies in two hours. This guide shows the exact formula, worked examples for the battery sizes sold in every Pakistani market, and why your real backup is usually shorter than the maths says.</p>
+
+  <h2>The formula: battery Ah × voltage ÷ load</h2>
+  <p>Backup time is just usable energy divided by load. But a battery never gives you all the energy printed on its label, so the full formula has three corrections:</p>
+  <p><strong>Backup hours = (volts × Ah × depth of discharge × inverter efficiency) ÷ load in watts</strong></p>
+  <p><strong>Volts × Ah</strong> is the energy stored in the battery — a 12 V, 200 Ah battery stores 12 × 200 = 2,400 Wh. <strong>Depth of discharge</strong> is how much of that you can safely use: only about 50% for a lead-acid battery (drain it deeper and its life falls fast), but about 90% for a lithium battery. <strong>Inverter efficiency</strong> is what survives the DC-to-AC conversion — usually around 85%, so roughly 15% is lost as heat. That is why a "2,400 Wh" battery gives you only about 1,020 Wh of real backup.</p>
+
+  <h2>Typical loads in a Pakistani home</h2>
+  <p>Before you can use the formula, you need your load in watts. These are the typical values for appliances in Pakistani homes:</p>
+  <div class="table-scroll">
+  <table class="data">
+    <tr><th>Appliance</th><th class="num">Watts</th><th>Appliance</th><th class="num">Watts</th></tr>
+    <tr><td>Ceiling fan</td><td class="num">80 W</td><td>LED TV</td><td class="num">50 W</td></tr>
+    <tr><td>BLDC (energy-saver) fan</td><td class="num">35 W</td><td>Laptop</td><td class="num">50 W</td></tr>
+    <tr><td>LED bulb</td><td class="num">10 W</td><td>Wi-Fi router</td><td class="num">15 W</td></tr>
+    <tr><td>Fridge (running)</td><td class="num">150 W</td><td>Energy-saver bulb</td><td class="num">20 W</td></tr>
+  </table>
+  </div>
+  <p>A common evening load — two ceiling fans, four LED bulbs, one TV and a router — is 160 + 40 + 50 + 15 = <strong>265 W</strong>. Add a fridge and you are at about 415 W. The single biggest lever on backup time is the fan: swapping two old 80 W ceiling fans for 35 W BLDC fans cuts 90 W off your load, which can nearly double your backup time on the same battery.</p>
+
+  <h2>Worked example: 200 Ah battery at 300 W</h2>
+  <p>Take the most common setup in Pakistan — a 12 V, 200 Ah lead-acid battery running a 300 W load (two fans, lights, TV and router):</p>
+  <div class="table-scroll">
+  <table class="data">
+    <tr><th>Step</th><th class="num">Calculation</th><th class="num">Result</th></tr>
+    <tr><td>Stored energy</td><td class="num">12 V × 200 Ah</td><td class="num">2,400 Wh</td></tr>
+    <tr><td>Usable (50% depth of discharge)</td><td class="num">2,400 × 50%</td><td class="num">1,200 Wh</td></tr>
+    <tr><td>After inverter (85% efficient)</td><td class="num">1,200 × 85%</td><td class="num">1,020 Wh</td></tr>
+    <tr><td>Backup time at 300 W</td><td class="num">1,020 ÷ 300</td><td class="num"><strong>3.4 hours (3 h 24 min)</strong></td></tr>
+  </table>
+  </div>
+  <p>The same battery in lithium gives 2,400 × 90% × 85% = 1,836 Wh, or about <strong>6 hours 7 minutes</strong> — nearly double. And for the inverter size: 300 W ÷ 0.8 power factor = 375 VA, so a <strong>500 VA inverter</strong> is the right minimum, with headroom for a fridge starting up. Try your own numbers in our <a href="../../ups-backup-calculator/">UPS Backup Time Calculator</a>.</p>
+
+  <h2>Backup time by battery size</h2>
+  <p>Here is the table for the three battery sizes sold in almost every Pakistani market, all 12 V lead-acid at 85% inverter efficiency:</p>
+  <div class="table-scroll">
+  <table class="data">
+    <tr><th>Battery</th><th class="num">Usable Wh</th><th class="num">150 W load</th><th class="num">300 W load</th><th class="num">500 W load</th></tr>
+    <tr><td>100 Ah</td><td class="num">510 Wh</td><td class="num">3 h 24 min</td><td class="num">1 h 42 min</td><td class="num">1 h 1 min</td></tr>
+    <tr><td>150 Ah</td><td class="num">765 Wh</td><td class="num">5 h 6 min</td><td class="num">2 h 33 min</td><td class="num">1 h 32 min</td></tr>
+    <tr><td>200 Ah</td><td class="num">1,020 Wh</td><td class="num">6 h 48 min</td><td class="num">3 h 24 min</td><td class="num">2 h 2 min</td></tr>
+  </table>
+  </div>
+  <p>Two patterns jump out. First, halving the load more than doubles nothing — it exactly doubles the time, so cutting watts is the cheapest way to buy hours. Second, a 150 Ah battery running just one 80 W fan lasts about 9 hours 34 minutes; two fans, about 4 hours 47 minutes. If your load shedding is 2–3 hours and your load is only fans and lights, even a 150 Ah battery is plenty.</p>
+
+  <h2>What size battery do I need?</h2>
+  <p>Work backwards from the hours you want: <strong>Ah needed = (load in watts × hours) ÷ (battery volts × usable share × efficiency)</strong>. For a 12 V lead-acid battery that is watts × hours ÷ 5.1; for lithium, watts × hours ÷ 9.18. A 300 W load for 4 hours needs about 235 Ah — two 150 Ah batteries in parallel (300 Ah). A 500 W load for 4 hours needs about 392 Ah — two 200 Ah batteries in parallel. On lithium the same 500 W for 4 hours needs only about 218 Ah, which is why a single 25.6 V 100 Ah lithium battery on a 24 V UPS can run a 300 W load for about 6 hours.</p>
+
+  <h2>Inverter vs UPS — what's the difference?</h2>
+  <p>People use the two words interchangeably, but they are not the same thing. A <strong>UPS</strong> is an inverter, a battery and a charger in one box, with automatic switchover in milliseconds — it was made for computers and small loads, where even a blink matters. A standalone <strong>inverter</strong> needs a separate battery and charger, switches over more slowly (your lights will flicker), and is the usual choice for running a whole home's fans and lights, because you can pair it with a much bigger battery. A <strong>hybrid solar inverter</strong> adds solar panels to the same box, so the battery charges from the sun during the day. For backup sizing, though, the maths is identical — the formula above works for all three.</p>
+
+  <h2>Why real backup is shorter than the formula</h2>
+  <p>If your UPS gave 3 hours when new and now gives 2, the battery — not the maths — is the reason. Three things eat into real backup. First, <strong>Peukert's law</strong>: lead-acid batteries give less capacity when you draw current hard, so a 185 Ah tubular battery at a 300 W load gives about 2 hours 20 minutes in practice, not the 3 hours the simple formula suggests. Second, <strong>age and heat</strong>: every deep discharge and every hot summer shaves capacity off a lead-acid battery. Third, <strong>incomplete recharging</strong>: a flat 200 Ah battery takes about 10–11 hours on a standard 15 A charger, so if load shedding comes twice a day, the battery may never fully recharge. Two things help: tubular batteries tolerate 60–70% depth of discharge instead of 50%, and a 24 V system (two 12 V batteries in series) lasts more than twice as long as one battery on a 12 V UPS, because each battery carries half the current.</p>
+
+  <h2>Five ways to make your backup last longer</h2>
+  <p><strong>1. Switch to BLDC fans.</strong> 35 W instead of 80 W per fan — the single biggest saving in most homes.</p>
+  <p><strong>2. Run only the essentials.</strong> Turn the fridge off during short outages (it stays cold for hours if unopened) and skip the TV.</p>
+  <p><strong>3. Keep the battery cool and watered.</strong> Shade it from direct sun, and top up distilled water in flooded batteries every month or two.</p>
+  <p><strong>4. Don't drain it to zero.</strong> Stopping at 50% doubles the battery's life compared with running it flat every day.</p>
+  <p><strong>5. Size the inverter right.</strong> A 300 W load needs about 375 VA, so buy 500 VA — but don't buy a 3,000 VA inverter for a 300 W load, because big inverters waste more power just being on.</p>
+
+  <div class="callout callout-green">
+    <b>Calculate your exact backup time</b>
+    Use the <a href="../../ups-backup-calculator/">UPS Backup Time Calculator Pakistan</a> — pick your appliances and battery size, and see backup hours, usable watt-hours and the recommended inverter size instantly.
+  </div>
+
+  <h2>Lead-acid vs lithium: which battery should you buy?</h2>
+  <p>Almost every UPS in Pakistan runs on a lead-acid battery, but lithium batteries are now appearing in shops, and the choice matters more than the brand. The difference is depth of discharge: a lead-acid battery can safely use only about 50% of its capacity, while a lithium battery can use about 90%. That is why the same 200 Ah size gives about 3 hours 24 minutes on lead-acid at 300 W but about 6 hours 7 minutes on lithium. Lithium also lasts far longer — thousands of charge cycles against a few hundred for lead-acid — and it charges faster, holds its voltage steady as it discharges, and needs no water top-ups. The catch is the price: a lithium battery costs several times more than a lead-acid battery of the same Ah, and it needs a compatible inverter or UPS, because an ordinary UPS charger can damage it. For a home that faces daily load shedding, lead-acid is still the practical choice for most families, because the battery is replaced every few years anyway and the upfront cost is far lower. Lithium makes sense where the UPS runs every day and the battery is cycled deeply — for a shop, an office, or a home with solar — because the longer life and the deeper usable capacity pay back the higher price over time.</p>
+  <div class="table-scroll">
+  <table class="data">
+    <tr><th></th><th>Lead-acid (tubular)</th><th>Lithium (LiFePO4)</th></tr>
+    <tr><td>Usable capacity</td><td>About 50% (60–70% for tubular)</td><td>About 90%</td></tr>
+    <tr><td>200 Ah at 300 W</td><td>About 3 h 24 min</td><td>About 6 h 7 min</td></tr>
+    <tr><td>Life</td><td>A few hundred deep cycles</td><td>Thousands of cycles</td></tr>
+    <tr><td>Maintenance</td><td>Top up distilled water regularly</td><td>None</td></tr>
+    <tr><td>Cost</td><td>Lower upfront</td><td>Several times more upfront</td></tr>
+    <tr><td>Best for</td><td>Most homes, occasional use</td><td>Daily deep cycling, solar homes</td></tr>
+  </table>
+  </div>
+
+  <h2>Charging the battery properly</h2>
+  <p>A battery that is never fully recharged dies young, and charging is where most UPS setups fail. A flat 200 Ah battery takes about 10–11 hours on a standard 15 A charger, so if load shedding comes twice a day, the battery may never fully recharge between outages — and a lead-acid battery left half-charged loses capacity permanently. The rule of thumb is that the charger current should be about 10% of the battery's Ah: a 200 Ah battery wants about a 20 A charger, and a 100 Ah battery about a 10 A charger. A charger that is too small takes too long; a charger that is far too big overheats the battery. Flooded batteries also need their distilled water topped up every month or two — never tap water, which leaves deposits on the plates — and the battery should be kept cool and shaded, because every hot summer shaves capacity off a lead-acid battery. If your UPS has a solar input, the panels can charge the battery during the day while the sun shines, which is the cheapest way to keep it full through a summer of load shedding.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How is UPS backup time calculated?</summary><p>Backup hours = (battery volts × amp-hours × depth of discharge × inverter efficiency) ÷ load in watts. A lead-acid battery can safely use only 50% of its capacity; a lithium battery about 90%. Inverter efficiency is typically around 85%.</p></details>
+    <details><summary>How long will a 12V 200Ah battery last on a 300W load?</summary><p>A 12V 200Ah lead-acid battery stores 2,400 Wh, but only 50% is usable, and the inverter loses about 15% — leaving 1,020 usable Wh. At a 300 W load that gives 3.4 hours, or 3 hours 24 minutes. The same size lithium battery would last about 6 hours 7 minutes.</p></details>
+    <details><summary>How long will a 150Ah battery run a fan?</summary><p>A 12V 150Ah lead-acid battery gives about 765 usable Wh (12 × 150 × 50% × 85%). One 80 W ceiling fan runs for about 9 hours 34 minutes on it; two fans (160 W) for about 4 hours 47 minutes. A 35 W BLDC fan alone would run for over 21 hours.</p></details>
+    <details><summary>What is the difference between a UPS and an inverter?</summary><p>A UPS is an inverter, a battery and a charger in one box, with automatic switchover in milliseconds — made for computers and small loads. A standalone inverter needs a separate battery and charger, switches over more slowly, and is the usual choice for running a whole home's fans and lights. A hybrid solar inverter adds solar panels to the same box.</p></details>
+    <details><summary>What size battery do I need for 4 hours backup?</summary><p>Ah needed = (load in watts × hours) ÷ (battery volts × usable share × efficiency). For a 12 V lead-acid battery that is watts × hours ÷ 5.1. A 300 W load for 4 hours needs about 235 Ah — two 150 Ah batteries in parallel. A 500 W load for 4 hours needs about 392 Ah — two 200 Ah batteries in parallel.</p></details>
+    <details><summary>Why is my real UPS backup shorter than the calculator says?</summary><p>The simple formula assumes a healthy, new battery at room temperature. In practice, lead-acid batteries give less capacity at heavy loads (Peukert's law) — a 185 Ah tubular battery at 300 W gives about 2 hours 20 minutes, not 3 hours. Age, summer heat and incomplete recharging between outages all shorten backup further.</p></details>
+  </div>
+
+  <div class="related">
+    <h3>Related tools &amp; guides</h3>
+    <ul>
+      <li><a href="../../ups-backup-calculator/">UPS Backup Time Calculator Pakistan</a></li>
+      <li><a href="../../electricity-solar/">Electricity, Solar &amp; UPS tools</a></li>
+      <li><a href="../../solar-panel-calculator/">Solar Panel Calculator Pakistan</a></li>
+      <li><a href="../how-electricity-bill-calculated/">How Your Electricity Bill Is Calculated in Pakistan</a></li>
+      <li><a href="../">All blog articles</a></li>
+    </ul>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="cols">
+      <div class="f-col">
+        <a class="logo" href="../../">Hisaab<span>.pk</span></a>
+        <p>Free online calculators for Pakistan — zakat, tax, electricity, gold and more. No sign-up, no fees.</p>
+        <p class="lang-note">Also available in <a href="../../ur/">اردو</a> and <a href="../../ar/">العربية</a>.</p>
+      </div>
+      <div class="f-col">
+        <b>Popular Tools</b>
+        <a href="../../zakat-calculator/">Zakat Calculator</a>
+        <a href="../../salary-tax-calculator/">Salary Tax Calculator</a>
+        <a href="../../electricity-bill-calculator/">Electricity Bill Calculator</a>
+        <a href="../../gold-calculator/">Gold Calculator</a>
+        <a href="../../tola-gram-converter/">Tola to Gram Converter</a>
+        <a href="../../ups-backup-calculator/">UPS Backup Calculator</a>
+        <a href="../../nisab-calculator/">Nisab Calculator</a>
+        <a href="../../fitrana-calculator/">Fitrana Calculator</a>
+      </div>
+      <div class="f-col">
+        <b>Categories</b>
+        <a href="../../zakat/">Zakat &amp; Islamic Finance</a>
+        <a href="../../tax-salary/">Tax &amp; Salary</a>
+        <a href="../../electricity-solar/">Electricity, Solar &amp; UPS</a>
+        <a href="../../gold-currency/">Gold &amp; Currency</a>
+        <a href="../../pakistan-tools/">Pakistan Tools</a>
+        <a href="../../general/">General Calculators</a>
+      </div>
+      <div class="f-col">
+        <b>Company</b>
+        <a href="../../about/">About Us</a>
+        <a href="../../contact/">Contact Us</a>
+        <a href="../../blog/">Blog</a>
+        <a href="../../all-tools/">All Tools</a>
+        <b class="f-sub">Legal</b>
+        <a href="../../privacy-policy/">Privacy Policy</a>
+        <a href="../../terms/">Terms of Use</a>
+        <a href="../../disclaimer/">Disclaimer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copy">&copy; <span class="js-year">2026</span> Hisaab.pk – Free Zakat Calculator Pakistan, Salary Tax Calculator, Electricity Bill Calculator, Gold Price &amp; Online Tools for Pakistan. All Rights Reserved.</p>
+      <p class="made">Made for Pakistan — Free tools, no sign-up.</p>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+</body>
+</html>
